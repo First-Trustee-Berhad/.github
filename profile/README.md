@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/First-Trustee-Berhad/Company-Website/main/dist/assets/logo.png" alt="First Trustee Berhad" width="200">
+  <img src="logo.png" alt="First Trustee Berhad" width="200">
 </p>
 
 <h3 align="center">Trusted stewardship, lasting success.</h3>
@@ -29,10 +29,6 @@ All services are subject to due diligence. Ask us about scope and fees.
 - **Care in the details.** The human impact matters as much as the paperwork.
 - **Clarity in conversation.** Plain explanations and room for questions.
 - **A long-term view.** Arrangements built to last as circumstances change.
-
-## Repositories
-
-- [**Company-Website**](https://github.com/First-Trustee-Berhad/Company-Website): our public website, a static site with no build step. See its README to preview, edit or publish it.
 
 ## Contact
 
