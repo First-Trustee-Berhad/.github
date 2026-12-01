@@ -3,24 +3,25 @@
 </p>
 
 <h3 align="center">Trusted stewardship, lasting success.</h3>
-<p align="center">Wealth preservation, protection and growth, for individuals and corporates in Malaysia.</p>
+<p align="center">Wealth preservation, protection and growth, from Kuala Lumpur, Malaysia.</p>
 
 ---
 
 ## About us
 
-**First Trustee Berhad** is a Kuala Lumpur trustee company. We provide trustee, nominee and will writing services for individuals and corporates, and we start every arrangement by listening.
+**First Trustee Berhad** is a Kuala Lumpur trustee company. We provide trust, escrow, custody, nominee, succession planning and will writing services, and we start every arrangement by listening.
 
 ## Our services
 
-| Service | For |
-|---|---|
-| Nominee Director Services | Individuals and corporates |
-| Nominee Shareholder Services | Individuals and corporates |
-| Registered Office Address Services | Individuals and corporates |
-| Corporate Trust | Individuals and corporates |
-| Private Trust | Individuals and corporates |
-| Will Writing | Individuals only |
+- Will Writing
+- Private Trust
+- Corporate Trust
+- Escrow Account
+- Nominee Directors & Shareholders
+- Succession Planning
+- Custodian Services
+- Charitable Trust
+- Interest Schemes
 
 All services are subject to due diligence. Ask us about scope and fees.
 
